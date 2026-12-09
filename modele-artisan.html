@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Valmont — Menuiserie &amp; Ébénisterie dans les Vosges</title>
+  <meta name="description" content="Démo de site vitrine artisanal pour Atelier Valmont : escaliers, agencement sur mesure et mobilier en bois massif dans les Vosges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modele-artisan.css">
+</head>
+<body>
+  <header class="banniere-artisan">
+    <div class="bandeau-superieur">
+      <div class="wrap bandeau-inner">
+        <span>Démo site vitrine artisan — Atelier Valmont (Vosges)</span>
+        <a href="../index.html" class="lien-retour-demo">← Retour au portfolio</a>
+      </div>
+    </div>
+
+    <div class="banniere-principale">
+      <div class="wrap identite-artisan">
+        <a href="#" class="bloc-marque" aria-label="Atelier Valmont - Accueil">
+          <img src="image/logo-atelier-valmont.png" alt="Atelier Valmont — Ébénisterie familiale" class="logo-banniere">
+        </a>
+      </div>
+    </div>
+
+    <nav class="nav-artisan" aria-label="Navigation principale">
+      <div class="wrap nav-artisan-inner">
+        <a href="#histoire">L'Atelier</a>
+        <a href="#savoir-faire">Savoir-faire</a>
+        <a href="#espace-bas" data-cible-vue="realisations">Chantiers &amp; créations</a>
+        <a href="#espace-bas" data-cible-vue="estimation">Estimation</a>
+        <a href="#espace-bas" data-cible-vue="contact">Contact</a>
+        <a href="#espace-bas" data-cible-vue="contact" class="nav-cta">Demander un devis</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="corps-avec-menu">
+    <aside class="menu-gauche-sombre" aria-label="Menu latéral des rubriques">
+      <div class="menu-gauche-inner">
+        <div class="menu-gauche-entete">
+          <span class="menu-gauche-tag">Rubriques</span>
+          <p class="menu-gauche-titre">Atelier Valmont</p>
+        </div>
+
+        <ul class="menu-gauche-liste">
+          <li>
+            <button type="button" class="menu-gauche-btn is-actif" data-vue="realisations">
+              <span class="menu-gauche-label">Chantiers &amp; créations</span>
+              <span class="menu-gauche-desc">Réalisations &amp; catégories</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="menu-gauche-btn" data-vue="estimation">
+              <span class="menu-gauche-label">Simulateur d'estimation rapide</span>
+              <span class="menu-gauche-desc">Repère budgétaire sur mesure</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="menu-gauche-btn" data-vue="contact">
+              <span class="menu-gauche-label">Prise de contact</span>
+              <span class="menu-gauche-desc">Atelier, horaires &amp; devis</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="contenu-principal-droite">
+      <section id="histoire" class="hero">
+        <div class="wrap">
+          <div class="hero-intro-grid">
+            <div class="hero-entete">
+              <span class="eyebrow">Qui sommes-nous · Vosges · Depuis 2006</span>
+              <h1>Atelier Valmont : l'ébénisterie familiale qui traverse le temps</h1>
+              <p class="hero-chapo">
+                Fondé en 2006 au cœur des Vosges, Atelier Valmont est avant tout une histoire de famille, de passion et de travail bien fait.
+              </p>
+              <div class="hero-valeurs">
+                <div class="valeur-item">
+                  <strong>2006</strong>
+                  <span>Création de l'atelier par Julien Valmont</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>2 générations</strong>
+                  <span>Transmission familiale entre Julien et sa fille Claire</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>Ancienne scierie</strong>
+                  <span>Bureau d'étude, fabrication et stockage réunis</span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="hero-visuel">
+              <img src="image/equipe-atelier-valmont.png" alt="L'équipe de l'Atelier Valmont réunie devant l'atelier et les véhicules dans les Vosges" class="hero-photo">
+              <figcaption class="hero-legende">
+                L'équipe et l'atelier — un ancrage local et une fabrication à taille humaine.
+              </figcaption>
+            </figure>
+          </div>
+
+          <article class="chronique-ouvrage" aria-label="Histoire et valeurs de l'Atelier Valmont">
+            <div class="ouvrage-chapitre">
+              <h2>Une histoire de passion, de bois et de transmission</h2>
+              <p class="lettrine">
+                Fondé en 2006 au cœur des Vosges, Atelier Valmont est avant tout une histoire de famille, de passion et de travail bien fait.
+              </p>
+              <p>
+                À l'origine du projet, il y a un homme, Julien Valmont, ébéniste de métier, animé depuis toujours par le plaisir de travailler le bois et de donner vie à des pièces uniques. Après plusieurs années passées au sein d'ateliers traditionnels, il décide de créer sa propre entreprise avec une ambition simple : proposer aux particuliers et aux professionnels des ouvrages de menuiserie et d'ébénisterie conçus pour durer.
+              </p>
+              <p>
+                C'est dans un petit atelier de 80 m², installé dans un ancien bâtiment agricole rénové, que débute l'aventure. Les premiers projets sont modestes : la fabrication de meubles sur mesure, la restauration de pièces anciennes, quelques aménagements intérieurs et des travaux de menuiserie pour les habitants des environs.
+              </p>
+              <p>
+                À cette époque, Julien travaille seul, accompagné de ses machines, de ses outils et d'une passion qui ne le quitte jamais. Chaque commande est une occasion de démontrer qu'un travail artisanal peut allier précision, élégance et solidité.
+              </p>
+              <p>
+                Très rapidement, le bouche-à-oreille fait son chemin. Les clients apprécient la qualité des réalisations, mais aussi la proximité et la disponibilité de l'artisan. Les projets se multiplient, les demandes évoluent et l'atelier commence à se faire une place dans le paysage artisanal vosgien.
+              </p>
+            </div>
+
+            <div class="ouvrage-suite" id="ouvrage-suite">
+              <div class="ouvrage-chapitre">
+                <h2>Une entreprise qui grandit avec ses projets</h2>
+                <p>
+                  En 2010, face à une activité en constante progression, Atelier Valmont franchit une première étape importante avec l'arrivée de son premier salarié. Ce recrutement marque le début d'une nouvelle aventure : celle d'une entreprise qui se développe tout en conservant son identité artisanale.
+                </p>
+                <p>
+                  L'année suivante, l'atelier s'agrandit et investit dans de nouveaux équipements afin de répondre à des projets plus ambitieux. La fabrication de mobilier sur mesure laisse progressivement place à une activité plus diversifiée, intégrant la conception d'escaliers, l'agencement intérieur et la réalisation d'ouvrages de menuiserie complexes.
+                </p>
+                <p>
+                  En 2014, l'entreprise s'installe dans ses locaux actuels, un ancien bâtiment de scierie réhabilité à proximité des forêts vosgiennes. Ce nouvel espace permet de réunir sous un même toit le bureau d'étude, l'atelier de fabrication et les espaces de stockage.
+                </p>
+                <p>
+                  Cette évolution représente bien plus qu'un changement de locaux. Elle traduit une volonté de maîtriser davantage chaque étape de la fabrication, depuis les premières esquisses jusqu'à la pose finale.
+                </p>
+                <p>
+                  Au fil des années, l'équipe s'étoffe. Menuisiers, ébénistes et poseurs rejoignent l'aventure, apportant chacun leur expérience, leur sensibilité et leur savoir-faire. L'entreprise se structure, modernise progressivement ses équipements et développe de nouvelles compétences, sans jamais renoncer à l'exigence qui a fait sa réputation.
+                </p>
+              </div>
+
+              <div class="ouvrage-chapitre">
+                <h2>Le bois comme matière vivante</h2>
+                <p>
+                  Chez Atelier Valmont, le bois n'est pas simplement un matériau de construction. C'est une matière vivante, riche de nuances, de textures et d'histoires.
+                </p>
+                <p>
+                  Nous travaillons principalement des essences reconnues pour leurs qualités esthétiques et mécaniques, comme le chêne, le hêtre, le frêne ou encore le noyer. Lorsque les caractéristiques du projet le permettent, nous privilégions les bois issus de filières locales et régionales, afin de valoriser les ressources de notre territoire.
+                </p>
+                <p>
+                  Chaque pièce est sélectionnée avec attention. Le veinage, les variations de teinte, les nœuds et les particularités naturelles du bois sont autant d'éléments qui participent à son caractère.
+                </p>
+                <p>
+                  Nous croyons qu'un ouvrage réussi ne cherche pas à effacer la nature du matériau, mais à la mettre en valeur.
+                </p>
+                <p>
+                  C'est pourquoi nous accordons une importance particulière aux assemblages traditionnels, à la précision des ajustements et au choix des finitions. Huiles naturelles, vernis adaptés ou finitions mates : chaque traitement est étudié en fonction de l'usage, de l'environnement et du rendu souhaité.
+                </p>
+                <p>
+                  Notre objectif est simple : créer des ouvrages qui vieillissent avec élégance et qui peuvent accompagner plusieurs générations.
+                </p>
+              </div>
+
+              <div class="ouvrage-chapitre">
+                <h2>Un savoir-faire au service de vos projets</h2>
+                <p>
+                  Au fil de son évolution, Atelier Valmont a développé une expertise qui couvre aujourd'hui plusieurs domaines complémentaires.
+                </p>
+
+                <h3>La menuiserie intérieure</h3>
+                <p>
+                  Escaliers, portes, parquets, habillages muraux et aménagements sous pente : nous concevons des ouvrages adaptés aux contraintes de chaque habitation.
+                </p>
+                <p>
+                  Chaque projet commence par une rencontre et une étude précise des lieux. Nous prenons le temps de comprendre les habitudes de vie, les attentes esthétiques et les particularités techniques afin de proposer une solution cohérente et durable.
+                </p>
+
+                <h3>L'ébénisterie et le mobilier sur mesure</h3>
+                <p>
+                  Bibliothèques, tables, meubles de rangement, bureaux ou pièces uniques : notre atelier imagine et fabrique des meubles qui s'intègrent naturellement à leur environnement.
+                </p>
+                <p>
+                  Nous aimons particulièrement les projets qui demandent de trouver un équilibre entre fonctionnalité, proportions et caractère. Un meuble doit répondre à un besoin, mais il doit aussi avoir une présence, une identité et une raison d'être.
+                </p>
+
+                <h3>L'agencement intérieur</h3>
+                <p>
+                  Depuis plusieurs années, nous accompagnons également les particuliers et les professionnels dans leurs projets d'agencement.
+                </p>
+                <p>
+                  Cuisines, dressings, espaces de travail, commerces ou lieux d'accueil : nous concevons des aménagements qui optimisent les volumes tout en conservant une véritable cohérence esthétique.
+                </p>
+                <p>
+                  Notre approche repose sur une collaboration étroite avec nos clients, mais aussi avec les autres artisans et professionnels intervenant sur le chantier.
+                </p>
+              </div>
+
+              <div class="ouvrage-chapitre">
+                <h2>Une entreprise familiale, des valeurs qui restent</h2>
+                <p>
+                  Malgré son développement, Atelier Valmont a conservé ce qui faisait sa force à ses débuts : une structure à taille humaine, une relation directe avec ses clients et une attention particulière portée à chaque réalisation.
+                </p>
+                <p>
+                  La famille reste au cœur de l'entreprise. Aujourd'hui, Julien partage la direction de l'atelier avec sa fille Claire, qui a rejoint l'entreprise après une formation en agencement et conception de mobilier.
+                </p>
+                <p>
+                  Son arrivée marque une nouvelle étape dans l'histoire familiale. Elle apporte un regard différent, une sensibilité contemporaine et une maîtrise des outils de conception numérique, tout en s'inscrivant dans la continuité du savoir-faire transmis au fil des années.
+                </p>
+                <p>
+                  Cette complémentarité entre expérience et nouvelles idées permet à Atelier Valmont d'évoluer sans perdre son identité.
+                </p>
+                <p>
+                  Nos valeurs reposent sur quatre engagements fondamentaux :
+                </p>
+
+                <ul class="liste-engagements">
+                  <li>
+                    <strong>Le respect du travail bien fait.</strong> Chaque ouvrage est réalisé avec soin, dans le respect des règles de l'art et des exigences propres à notre métier.
+                  </li>
+                  <li>
+                    <strong>La durabilité.</strong> Nous privilégions les matériaux de qualité, les assemblages solides et les solutions conçues pour résister au temps et à l'usage.
+                  </li>
+                  <li>
+                    <strong>La proximité.</strong> Nous favorisons les échanges directs, l'écoute et la transparence à chaque étape du projet.
+                  </li>
+                  <li>
+                    <strong>La transmission.</strong> Nous considérons que le savoir-faire artisanal se construit et se partage. Former les nouvelles générations, transmettre les bons gestes et préserver les techniques traditionnelles font partie intégrante de notre métier.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="ouvrage-chapitre">
+                <h2>Un ancrage vosgien, une vision durable</h2>
+                <p>
+                  Implanté dans les Vosges depuis sa création, Atelier Valmont entretient un lien profond avec son territoire.
+                </p>
+                <p>
+                  Les forêts, les paysages et la tradition du travail du bois font partie de notre environnement quotidien. Cet ancrage influence notre manière de concevoir les projets, de sélectionner les matériaux et d'envisager notre développement.
+                </p>
+                <p>
+                  Nous travaillons avec des fournisseurs et des partenaires locaux lorsque cela est possible, et nous cherchons à limiter les pertes de matière en valorisant les chutes de bois dans la fabrication de petites pièces, d'accessoires ou d'éléments complémentaires.
+                </p>
+                <p>
+                  Nous sommes convaincus que la qualité d'un ouvrage ne se mesure pas uniquement à son apparence, mais aussi à la manière dont il a été pensé, fabriqué et intégré dans son environnement.
+                </p>
+                <p>
+                  Notre ambition n'est pas de produire davantage, mais de produire mieux.
+                </p>
+              </div>
+
+              <div class="ouvrage-chapitre">
+                <h2>Aujourd'hui, et pour les années à venir</h2>
+                <p>
+                  Près de vingt ans après ses débuts, Atelier Valmont poursuit son développement avec la même conviction : le travail artisanal a toute sa place dans un monde qui évolue rapidement.
+                </p>
+                <p>
+                  Notre atelier associe aujourd'hui les techniques traditionnelles de menuiserie et d'ébénisterie aux outils modernes de conception et de fabrication. Cette complémentarité nous permet de répondre à des demandes variées, tout en conservant la souplesse et la précision qui caractérisent notre métier.
+                </p>
+                <p>
+                  Chaque nouveau projet est une occasion d'apprendre, d'innover et de transmettre.
+                </p>
+                <p>
+                  Qu'il s'agisse d'un escalier destiné à devenir la pièce maîtresse d'une maison, d'une bibliothèque conçue pour accueillir une collection familiale ou d'un agencement professionnel pensé dans les moindres détails, nous abordons chaque réalisation avec la même exigence.
+                </p>
+                <p>
+                  Parce qu'au-delà du bois, ce sont des lieux de vie, des habitudes et des histoires que nous contribuons à façonner.
+                </p>
+
+                <footer class="ouvrage-colophon">
+                  <p class="colophon-titre">
+                    Atelier Valmont — Depuis 2006, le savoir-faire du bois au service de vos projets.
+                  </p>
+                  <p class="colophon-devise">
+                    Une entreprise familiale, des gestes transmis, des ouvrages conçus pour traverser le temps.
+                  </p>
+                </footer>
+              </div>
+            </div>
+
+            <div class="ouvrage-action">
+              <button type="button" class="btn-ouvrage" id="toggle-ouvrage" aria-expanded="false" aria-controls="ouvrage-suite">
+                Lire la suite du récit de l'atelier
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="savoir-faire" class="savoir-faire">
+        <div class="wrap">
+          <span class="eyebrow">Métiers &amp; façonnage</span>
+          <h2>Un savoir-faire d'atelier</h2>
+          <p>
+            Chaque pièce est étudiée sur place, débitée puis assemblée avec soin afin d'allier solidité, proportions justes et finitions naturelles.
+          </p>
+
+          <div class="savoir-faire-grid">
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img src="image/savoir-faire-escalier.jpg" alt="Escalier en bois massif réalisé par l'Atelier Valmont" class="carte-metier-photo">
+              </figure>
+              <div class="carte-metier-corps">
+                <h3>Escaliers &amp; garde-corps</h3>
+                <p>
+                  Escaliers droits, quart-tournants ou sur limon central en chêne ou hêtre, avec marches massives et pose soignée.
+                </p>
+              </div>
+            </article>
+
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img src="image/savoir-faire-dressing.jpg" alt="Dressing sur mesure en bois dans un intérieur soigné" class="carte-metier-photo">
+              </figure>
+              <div class="carte-metier-corps">
+                <h3>Agencement &amp; sur-mesure</h3>
+                <p>
+                  Bibliothèques toute hauteur, dressings, rangements sous combles et plans de travail adaptés à vos espaces.
+                </p>
+              </div>
+            </article>
+
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img src="image/savoir-faire-table.jpg" alt="Table familiale en bois massif façonnée à l'atelier" class="carte-metier-photo">
+              </figure>
+              <div class="carte-metier-corps">
+                <h3>Mobilier en bois massif</h3>
+                <p>
+                  Tables familiales, consoles, bancs et pièces uniques travaillés avec des essences locales et des huiles naturelles.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="espace-bas" class="espace-bas" aria-label="Chantiers, estimation et contact">
+        <div class="wrap">
+          <div id="realisations" class="panneau-vue is-visible" data-panneau="realisations">
+            <span class="eyebrow">Chantiers &amp; créations</span>
+            <h2>Réalisations récentes</h2>
+            <p>
+              Filtrez par catégorie pour parcourir des exemples de projets d'ébénisterie et de menuiserie intérieure.
+            </p>
+
+            <div class="filtres" role="group" aria-label="Filtrer les réalisations">
+              <button type="button" class="filtre-btn is-actif" data-filtre="tous">Tout voir</button>
+              <button type="button" class="filtre-btn" data-filtre="escalier">Escaliers</button>
+              <button type="button" class="filtre-btn" data-filtre="agencement">Agencement</button>
+              <button type="button" class="filtre-btn" data-filtre="mobilier">Mobilier</button>
+            </div>
+
+            <div class="realisations-grid">
+              <article class="chantier" data-categorie="mobilier">
+                <div class="photo">Photo — Table de ferme en chêne massif</div>
+                <span class="badge">Mobilier</span>
+                <h3>Table de salle à manger en chêne</h3>
+                <p>Plateau massif de 240 cm, finition huile dure mate et piétement tenon-mortaise.</p>
+              </article>
+
+              <article class="chantier" data-categorie="agencement">
+                <div class="photo">Photo — Bibliothèque sur mesure en sapin et chêne</div>
+                <span class="badge">Agencement</span>
+                <h3>Bibliothèque murale &amp; rangements bas</h3>
+                <p>Intégration sur mesure autour d'un mur de salon avec portes affleurantes et tiroirs.</p>
+              </article>
+
+              <article class="chantier" data-categorie="escalier">
+                <div class="photo">Photo — Escalier quart-tournant en chêne</div>
+                <span class="badge">Escaliers</span>
+                <h3>Escalier quart-tournant sur mesure</h3>
+                <p>Marches épaisses en chêne massif et contremarches peintes pour une maison rénovée.</p>
+              </article>
+
+              <article class="chantier" data-categorie="agencement">
+                <div class="photo">Photo — Dressing et penderie sous pente</div>
+                <span class="badge">Agencement</span>
+                <h3>Aménagement sous combles</h3>
+                <p>Optimisation d'un volume mansardé avec penderies, étagères réglables et façades nettes.</p>
+              </article>
+            </div>
+          </div>
+
+          <div id="estimation" class="panneau-vue" data-panneau="estimation">
+            <span class="eyebrow">Repère indicatif</span>
+            <h2>Simulateur d'estimation rapide</h2>
+            <p>
+              Obtenez une fourchette indicative avant prise de cotes et devis détaillé sur place.
+            </p>
+
+            <form class="simulateur" id="simulateur-devis">
+              <label for="type-projet">Type de projet</label>
+              <select id="type-projet" name="type-projet">
+                <option value="table" data-base="1800">Table en bois massif (base indicative 1 800 €)</option>
+                <option value="bibliotheque" data-base="2600">Bibliothèque / rangement sur mesure (base 2 600 €)</option>
+                <option value="escalier" data-base="4500">Escalier sur mesure (base 4 500 €)</option>
+              </select>
+
+              <label for="finition">Finition souhaitée</label>
+              <select id="finition" name="finition">
+                <option value="1">Huile naturelle / finition standard</option>
+                <option value="1.15">Finition haut de gamme / détails travaillés (+15 %)</option>
+              </select>
+
+              <p class="resultat-estimation" id="resultat-estimation">
+                Estimation indicative : entre 1 620 € et 2 070 €
+              </p>
+            </form>
+          </div>
+
+          <div id="contact" class="panneau-vue" data-panneau="contact">
+            <span class="eyebrow">Prise de contact</span>
+            <h2>Discuter de votre projet</h2>
+            <p>
+              Pour un devis précis, une visite sur place ou des informations sur les délais de fabrication :
+            </p>
+
+            <div class="coordonnees">
+              <p><strong>Atelier Valmont</strong> — Remiremont et vallée de la Moselle (88)</p>
+              <p><strong>Téléphone :</strong> <a href="tel:0329620000">03 29 62 •• ••</a></p>
+              <p><strong>Horaires :</strong> Du lundi au vendredi, 8h00 – 18h00 (visites sur rendez-vous)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Atelier Valmont — Page de démonstration artisanale</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btnOuvrage = document.getElementById("toggle-ouvrage");
+      const suiteOuvrage = document.getElementById("ouvrage-suite");
+
+      if (btnOuvrage && suiteOuvrage) {
+        suiteOuvrage.hidden = true;
+        btnOuvrage.addEventListener("click", () => {
+          const estOuvert = !suiteOuvrage.hidden;
+          suiteOuvrage.hidden = estOuvert;
+          btnOuvrage.setAttribute("aria-expanded", String(!estOuvert));
+          btnOuvrage.textContent = estOuvert
+            ? "Lire la suite du récit de l'atelier"
+            : "Réduire le récit";
+        });
+      }
+
+      const boutonsMenu = document.querySelectorAll(".menu-gauche-btn");
+      const panneauxVue = document.querySelectorAll(".panneau-vue");
+      const liensNavVue = document.querySelectorAll("[data-cible-vue]");
+
+      function activerVue(nomVue) {
+        if (!nomVue) return;
+        boutonsMenu.forEach((btn) => {
+          btn.classList.toggle("is-actif", btn.dataset.vue === nomVue);
+        });
+        panneauxVue.forEach((panneau) => {
+          panneau.classList.toggle("is-visible", panneau.dataset.panneau === nomVue);
+        });
+      }
+
+      boutonsMenu.forEach((bouton) => {
+        bouton.addEventListener("click", () => {
+          activerVue(bouton.dataset.vue);
+        });
+      });
+
+      liensNavVue.forEach((lien) => {
+        lien.addEventListener("click", () => {
+          activerVue(lien.dataset.cibleVue);
+        });
+      });
+
+      const boutonsFiltre = document.querySelectorAll(".filtre-btn");
+      const cartesChantier = document.querySelectorAll(".chantier");
+
+      boutonsFiltre.forEach((bouton) => {
+        bouton.addEventListener("click", () => {
+          const filtre = bouton.dataset.filtre;
+
+          boutonsFiltre.forEach((b) => b.classList.remove("is-actif"));
+          bouton.classList.add("is-actif");
+
+          cartesChantier.forEach((carte) => {
+            const categorie = carte.dataset.categorie;
+            const visible = filtre === "tous" || categorie === filtre;
+            carte.style.display = visible ? "" : "none";
+          });
+        });
+      });
+
+      const selectProjet = document.getElementById("type-projet");
+      const selectFinition = document.getElementById("finition");
+      const resultat = document.getElementById("resultat-estimation");
+
+      function mettreAJourEstimation() {
+        if (!selectProjet || !selectFinition || !resultat) return;
+        const optionChoisie = selectProjet.options[selectProjet.selectedIndex];
+        const base = Number(optionChoisie.dataset.base || 0);
+        const coeff = Number(selectFinition.value || 1);
+        const total = base * coeff;
+        const min = Math.round(total * 0.9).toLocaleString("fr-FR");
+        const max = Math.round(total * 1.15).toLocaleString("fr-FR");
+        resultat.textContent = `Estimation indicative : entre ${min} € et ${max} €`;
+      }
+
+      if (selectProjet && selectFinition) {
+        selectProjet.addEventListener("change", mettreAJourEstimation);
+        selectFinition.addEventListener("change", mettreAJourEstimation);
+        mettreAJourEstimation();
+      }
+    })();
+  </script>
+</body>
+</html>
